@@ -1,0 +1,14 @@
+{
+  "playlist": [
+    {
+      "id": "example-song-001",
+      "title": "示例歌曲",
+      "artist": "AI 生成",
+      "cover": "https://your-cdn.com/music/example-song_cover.png",
+      "audio": "https://your-cdn.com/music/example-song.mp3",
+      "lyrics": "[Verse]\n这是示例歌词\n用于展示歌词格式\n\n[Chorus]\n你可以复制这段\n替换为自己的歌词",
+      "lyricsMode": "manual",
+      "updatedAt": "2026-01-01"
+    }
+  ]
+}
